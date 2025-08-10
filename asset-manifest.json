@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/blogging_app_using_useState/static/css/main.892d97df.css",
+    "main.js": "/blogging_app_using_useState/static/js/main.fc7a86d3.js",
+    "index.html": "/blogging_app_using_useState/index.html",
+    "main.892d97df.css.map": "/blogging_app_using_useState/static/css/main.892d97df.css.map",
+    "main.fc7a86d3.js.map": "/blogging_app_using_useState/static/js/main.fc7a86d3.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.892d97df.css",
+    "static/js/main.fc7a86d3.js"
+  ]
+}
